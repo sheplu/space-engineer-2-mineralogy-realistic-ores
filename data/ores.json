@@ -1,0 +1,486 @@
+{
+  "version": "0.1.0",
+  "generatedAt": "2026-04-30",
+  "game": {
+    "name": "Space Engineers 2",
+    "stage": "Early Access",
+    "dataAsOf": "2026-04-30"
+  },
+  "mod": {
+    "name": "Mineralogy: Realistic Ores",
+    "version": "0.1.0",
+    "baseGameDataVersion": "1.1.0"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_minerals"
+  ],
+  "notes": "Replaces base-game pure-element ores with realistic polymetallic minerals. Each ore's `composition` lists the fraction of base-game raw resources (iron, copper, stone, ...) yielded per unit. Percentages sum to 1.0. Location data is deferred — see dataGaps on each record.",
+  "resources": [
+    {
+      "id": "hematite",
+      "displayName": "Hematite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Common iron ore (Fe2O3). Surface and near-surface deposits.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "iron", "percentage": 0.65 },
+        { "resourceId": "stone", "percentage": 0.35 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Hematite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "magnetite",
+      "displayName": "Magnetite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "High-grade iron ore (Fe3O4). Richer than hematite but less common.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "iron", "percentage": 0.72 },
+        { "resourceId": "stone", "percentage": 0.28 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Magnetite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "chalcopyrite",
+      "displayName": "Chalcopyrite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Principal copper ore (CuFeS2). Bundled with iron and trace gold.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "copper", "percentage": 0.35 },
+        { "resourceId": "iron", "percentage": 0.30 },
+        { "resourceId": "gold", "percentage": 0.02 },
+        { "resourceId": "stone", "percentage": 0.33 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Chalcopyrite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "malachite",
+      "displayName": "Malachite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Oxidized copper ore. Surface-weathered deposits, striking green color.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "copper", "percentage": 0.55 },
+        { "resourceId": "stone", "percentage": 0.45 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Malachite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "pentlandite",
+      "displayName": "Pentlandite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Principal nickel ore ((Fe,Ni)9S8). Typically yields iron and trace cobalt.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "nickel", "percentage": 0.30 },
+        { "resourceId": "iron", "percentage": 0.35 },
+        { "resourceId": "cobalt", "percentage": 0.03 },
+        { "resourceId": "stone", "percentage": 0.32 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Pentlandite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "garnierite",
+      "displayName": "Garnierite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Nickel laterite. Lower grade but accessible surface deposits.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "nickel", "percentage": 0.25 },
+        { "resourceId": "iron", "percentage": 0.15 },
+        { "resourceId": "stone", "percentage": 0.60 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Garnierite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "galena",
+      "displayName": "Galena",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Principal lead ore (PbS). Frequently silver-bearing.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "lead", "percentage": 0.65 },
+        { "resourceId": "silver", "percentage": 0.02 },
+        { "resourceId": "stone", "percentage": 0.33 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Galena",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "cerussite",
+      "displayName": "Cerussite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Oxidized lead carbonate ore (PbCO3). Secondary deposits.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "lead", "percentage": 0.55 },
+        { "resourceId": "stone", "percentage": 0.45 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Cerussite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "argentite",
+      "displayName": "Argentite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "High-grade silver sulfide ore (Ag2S).",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "silver", "percentage": 0.70 },
+        { "resourceId": "stone", "percentage": 0.30 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Argentite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "electrum",
+      "displayName": "Electrum",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Native gold-silver alloy. Rare high-value find.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "gold", "percentage": 0.50 },
+        { "resourceId": "silver", "percentage": 0.40 },
+        { "resourceId": "stone", "percentage": 0.10 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Electrum",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "native_gold",
+      "displayName": "Native Gold",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Nearly pure native gold. Very rare.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "gold", "percentage": 0.90 },
+        { "resourceId": "stone", "percentage": 0.10 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Native_gold",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "chromite",
+      "displayName": "Chromite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Only significant chromium ore (FeCr2O4). Always bundled with iron.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "chromium", "percentage": 0.40 },
+        { "resourceId": "iron", "percentage": 0.25 },
+        { "resourceId": "stone", "percentage": 0.35 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Chromite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "crocoite",
+      "displayName": "Crocoite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Lead chromate (PbCrO4). Rare secondary source of chromium, bundled with lead.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "chromium", "percentage": 0.20 },
+        { "resourceId": "lead", "percentage": 0.50 },
+        { "resourceId": "stone", "percentage": 0.30 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Crocoite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "ilmenite",
+      "displayName": "Ilmenite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Titanium-iron oxide (FeTiO3). The main titanium ore; yields substantial iron.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "titanium", "percentage": 0.25 },
+        { "resourceId": "iron", "percentage": 0.35 },
+        { "resourceId": "stone", "percentage": 0.40 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Ilmenite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "rutile",
+      "displayName": "Rutile",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Titanium dioxide (TiO2). Purer titanium source than ilmenite, rarer.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "titanium", "percentage": 0.55 },
+        { "resourceId": "stone", "percentage": 0.45 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Rutile",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "sperrylite",
+      "displayName": "Sperrylite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Platinum arsenide (PtAs2). Most common platinum-group ore, trace nickel.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "platinum", "percentage": 0.40 },
+        { "resourceId": "nickel", "percentage": 0.05 },
+        { "resourceId": "stone", "percentage": 0.55 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Sperrylite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "native_platinum",
+      "displayName": "Native Platinum",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Native platinum nuggets alloyed with iron. Rare.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "platinum", "percentage": 0.70 },
+        { "resourceId": "iron", "percentage": 0.10 },
+        { "resourceId": "stone", "percentage": 0.20 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Native_metal",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "uraninite",
+      "displayName": "Uraninite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Principal uranium ore (UO2, pitchblende). Contains radiogenic lead.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "uranium", "percentage": 0.60 },
+        { "resourceId": "lead", "percentage": 0.05 },
+        { "resourceId": "stone", "percentage": 0.35 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Uraninite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "carnotite",
+      "displayName": "Carnotite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Secondary uranium-vanadate ore. Lower grade, surface-accessible.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "uranium", "percentage": 0.35 },
+        { "resourceId": "stone", "percentage": 0.65 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Carnotite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "cobaltite",
+      "displayName": "Cobaltite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Primary cobalt ore (CoAsS). Yields trace iron.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "cobalt", "percentage": 0.35 },
+        { "resourceId": "iron", "percentage": 0.10 },
+        { "resourceId": "stone", "percentage": 0.55 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Cobaltite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "erythrite",
+      "displayName": "Erythrite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Cobalt bloom — secondary hydrated cobalt arsenate. Surface indicator mineral, lower grade.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "cobalt", "percentage": 0.20 },
+        { "resourceId": "stone", "percentage": 0.80 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Erythrite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "magnesite",
+      "displayName": "Magnesite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Magnesium carbonate (MgCO3). Primary magnesium source.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "magnesium", "percentage": 0.25 },
+        { "resourceId": "stone", "percentage": 0.75 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Magnesite",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "dolomite",
+      "displayName": "Dolomite",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Calcium-magnesium carbonate. Lower magnesium yield but abundant.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "magnesium", "percentage": 0.15 },
+        { "resourceId": "stone", "percentage": 0.85 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Dolomite_(mineral)",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "quartz",
+      "displayName": "Quartz",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Silicon dioxide (SiO2). Primary silicon source, widely distributed.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "silicon", "percentage": 0.45 },
+        { "resourceId": "stone", "percentage": 0.55 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Quartz",
+      "dataGaps": ["volume_liters", "locations"]
+    },
+    {
+      "id": "olivine",
+      "displayName": "Olivine",
+      "type": "ore",
+      "mass_kg": 1,
+      "volume_liters": null,
+      "stackable": true,
+      "divisible": true,
+      "description": "Magnesium-iron silicate ((Mg,Fe)2SiO4). Yields silicon alongside magnesium and iron.",
+      "gameStatus": "active",
+      "locations": { "planets": [], "asteroidFields": [] },
+      "composition": [
+        { "resourceId": "silicon", "percentage": 0.20 },
+        { "resourceId": "magnesium", "percentage": 0.10 },
+        { "resourceId": "iron", "percentage": 0.15 },
+        { "resourceId": "stone", "percentage": 0.55 }
+      ],
+      "wiki": "https://en.wikipedia.org/wiki/Olivine",
+      "dataGaps": ["volume_liters", "locations"]
+    }
+  ]
+}

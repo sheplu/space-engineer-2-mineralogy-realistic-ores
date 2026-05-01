@@ -1,0 +1,26 @@
+{
+  "version": "0.1.0",
+  "generatedAt": "2026-04-30",
+  "game": {
+    "name": "Space Engineers 2",
+    "stage": "Early Access",
+    "dataAsOf": "2026-04-30"
+  },
+  "mod": {
+    "name": "Mineralogy: Realistic Ores",
+    "version": "0.1.0"
+  },
+  "notes": "Machine-readable index of every dataset in this mod. Paths are repo-relative — prepend the raw-content URL to fetch.",
+  "totalEntries": 25,
+  "datasets": [
+    {
+      "id": "ores",
+      "path": "data/ores.json",
+      "category": "resources",
+      "subcategory": "ores",
+      "description": "Polymetallic minerals replacing base-game pure-element ores. Each records a composition breakdown across base-game raw resources.",
+      "version": "0.1.0",
+      "entryCount": 25
+    }
+  ]
+}
